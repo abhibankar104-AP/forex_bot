@@ -1,0 +1,66 @@
+.ticket {
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px 0;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  transition: transform 0.2s;
+  font-family: "Poppins", sans-serif;
+}
+
+.ticket:hover {
+  transform: scale(1.02);
+}
+
+.ticket h3 {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  color: #0a3d62;
+}
+
+.ticket p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #1e272e;
+}
+
+.ticket.target {
+  border-left: 5px solid #20bf6b; /* green for target hit */
+}
+
+.ticket.stoploss {
+  border-left: 5px solid #eb3b5a; /* red for stoploss hit */
+}
+
+/* ========== RESPONSIVE ========== */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .ticket {
+    padding: 12px;
+  }
+
+  .ticket h3 {
+    font-size: 18px;
+  }
+
+  .ticket p {
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ticket {
+    padding: 10px;
+    margin: 8px 0;
+  }
+
+  .ticket h3 {
+    font-size: 16px;
+  }
+
+  .ticket p {
+    font-size: 12px;
+  }
+}
